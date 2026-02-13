@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         version="4.0">
+
+    <servlet>
+        <servlet-name>CareerPredictServlet</servlet-name>
+        <servlet-class>com.career.CareerPredictServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CareerPredictServlet</servlet-name>
+        <url-pattern>/predict</url-pattern>
+    </servlet-mapping>
+
+</web-app>
